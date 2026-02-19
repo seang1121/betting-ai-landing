@@ -125,6 +125,27 @@
         .section-header h2 { font-size: 34px; font-weight: 800; margin-bottom: 12px; }
         .section-header p { color: var(--muted); font-size: 16px; max-width: 500px; margin: 0 auto; }
 
+        /* FORM */
+        .form-section { background: var(--navy2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 88px 24px; }
+        .form-card { max-width: 560px; margin: 0 auto; background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 44px; position: relative; overflow: hidden; }
+        .form-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--blue), var(--green)); }
+        .form-card h2 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
+        .form-card .subtitle { color: var(--muted); font-size: 15px; margin-bottom: 30px; }
+        .form-group { margin-bottom: 20px; }
+        .form-group label { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 7px; }
+        .form-group input, .form-group textarea { width: 100%; padding: 13px 15px; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 9px; color: var(--text); font-size: 15px; font-family: inherit; transition: border-color 0.2s; outline: none; }
+        .form-group input:focus, .form-group textarea:focus { border-color: var(--blue); }
+        .form-group textarea { resize: vertical; min-height: 100px; }
+        .form-submit { width: 100%; padding: 15px; background: var(--blue); color: white; border: none; border-radius: 10px; font-size: 16px; font-weight: 700; cursor: pointer; margin-top: 4px; transition: all 0.2s; }
+        .form-submit:hover { background: var(--blue-dark); transform: translateY(-1px); }
+        .form-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
+        .form-error { display: none; color: #f87171; font-size: 13px; margin-top: 8px; padding: 10px 14px; background: rgba(248,113,113,0.08); border-radius: 6px; border: 1px solid rgba(248,113,113,0.2); }
+        .form-success { display: none; text-align: center; padding: 20px; }
+        .form-success .check-icon { width: 64px; height: 64px; background: rgba(16,185,129,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 18px; }
+        .form-success .check-icon i { color: var(--green); font-size: 28px; }
+        .form-success h3 { font-size: 22px; font-weight: 800; margin-bottom: 10px; }
+        .form-success p { color: var(--muted); font-size: 15px; }
+
         /* SPORT TABS */
         .sport-tabs {
             display: flex; border: 1px solid var(--border);
@@ -151,10 +172,6 @@
         .stat-table tr:last-child td { border-bottom: none; }
         .stat-table tr:hover td { background: rgba(255,255,255,0.02); }
         .stat-name { font-weight: 600; color: var(--text); }
-        .stat-desc { color: var(--muted); font-size: 13px; }
-        .stat-weight { font-size: 12px; font-weight: 700; padding: 3px 8px; border-radius: 6px; background: rgba(59,130,246,0.12); color: var(--blue); white-space: nowrap; }
-        .stat-weight.high { background: rgba(16,185,129,0.12); color: var(--green); }
-        .stat-weight.med  { background: rgba(245,158,11,0.12);  color: var(--amber); }
 
         /* FEATURES */
         .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
@@ -206,7 +223,7 @@
         .share-actions { display: flex; gap: 10px; justify-content: center; margin-top: 24px; flex-wrap: wrap; }
         .btn-copy { padding: 11px 24px; background: rgba(255,255,255,0.06); border: 1px solid var(--border); border-radius: 8px; color: var(--text); font-size: 14px; font-weight: 600; cursor: pointer; transition: all 0.2s; display: flex; align-items: center; gap: 8px; }
         .btn-copy:hover { background: rgba(255,255,255,0.1); }
-        .btn-copy.copied { background: rgba(16,185,129,0.15); border-color: rgba(16,185,129,0.3); color: var(--green); }
+        .btn-copy.copied { background: rgba(16,185,129,0.15); border-color: rgba(16,185,113,0.3); color: var(--green); }
 
         /* HOW IT WORKS */
         .steps { display: flex; gap: 32px; flex-wrap: wrap; justify-content: center; }
@@ -225,27 +242,6 @@
         .mlb-stats { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 14px; }
         .mlb-stat { font-size: 13px; color: var(--muted); display: flex; align-items: center; gap: 6px; }
         .mlb-stat i { color: #a78bfa; font-size: 11px; }
-
-        /* FORM */
-        .form-section { background: var(--navy2); border-top: 1px solid var(--border); padding: 88px 24px; }
-        .form-card { max-width: 560px; margin: 0 auto; background: var(--card-bg); border: 1px solid var(--border); border-radius: 16px; padding: 44px; position: relative; overflow: hidden; }
-        .form-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--blue), var(--green)); }
-        .form-card h2 { font-size: 26px; font-weight: 800; margin-bottom: 6px; }
-        .form-card .subtitle { color: var(--muted); font-size: 15px; margin-bottom: 30px; }
-        .form-group { margin-bottom: 20px; }
-        .form-group label { display: block; font-size: 13px; font-weight: 600; color: var(--muted); margin-bottom: 7px; }
-        .form-group input, .form-group textarea { width: 100%; padding: 13px 15px; background: rgba(255,255,255,0.04); border: 1px solid var(--border); border-radius: 9px; color: var(--text); font-size: 15px; font-family: inherit; transition: border-color 0.2s; outline: none; }
-        .form-group input:focus, .form-group textarea:focus { border-color: var(--blue); }
-        .form-group textarea { resize: vertical; min-height: 100px; }
-        .form-submit { width: 100%; padding: 15px; background: var(--blue); color: white; border: none; border-radius: 10px; font-size: 16px; font-weight: 700; cursor: pointer; margin-top: 4px; transition: all 0.2s; }
-        .form-submit:hover { background: var(--blue-dark); transform: translateY(-1px); }
-        .form-submit:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
-        .form-error { display: none; color: #f87171; font-size: 13px; margin-top: 8px; padding: 10px 14px; background: rgba(248,113,113,0.08); border-radius: 6px; border: 1px solid rgba(248,113,113,0.2); }
-        .form-success { display: none; text-align: center; padding: 20px; }
-        .form-success .check-icon { width: 64px; height: 64px; background: rgba(16,185,129,0.15); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 18px; }
-        .form-success .check-icon i { color: var(--green); font-size: 28px; }
-        .form-success h3 { font-size: 22px; font-weight: 800; margin-bottom: 10px; }
-        .form-success p { color: var(--muted); font-size: 15px; }
 
         /* FOOTER */
         .footer { text-align: center; padding: 36px 24px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--border); }
@@ -310,6 +306,37 @@
     <div class="stat-item"><span class="stat-number green">∞</span><span class="stat-label">Learning Loop</span></div>
 </div>
 
+<!-- REQUEST FORM -->
+<div class="form-section" id="request">
+    <div class="form-card">
+        <h2>Request Access</h2>
+        <p class="subtitle">Private group — tell us a bit about yourself and we'll get you set up.</p>
+        <div id="formError" class="form-error"></div>
+        <form id="requestForm">
+            <div class="form-group">
+                <label for="reqName">Full Name</label>
+                <input type="text" id="reqName" placeholder="John Smith" maxlength="100" required>
+            </div>
+            <div class="form-group">
+                <label for="reqEmail">Email Address</label>
+                <input type="email" id="reqEmail" placeholder="john@example.com" maxlength="200" required>
+            </div>
+            <div class="form-group">
+                <label for="reqReason">What do you bet on? <span style="color:var(--muted);font-weight:400;">(optional)</span></label>
+                <textarea id="reqReason" placeholder="NBA spreads, NHL puck line, NCAAB totals..." maxlength="2000"></textarea>
+            </div>
+            <button type="submit" class="form-submit" id="submitBtn">
+                <i class="fas fa-paper-plane"></i> Submit Request
+            </button>
+        </form>
+        <div class="form-success" id="formSuccess">
+            <div class="check-icon"><i class="fas fa-check"></i></div>
+            <h3>Request Submitted!</h3>
+            <p>We'll review your request and reach out with your login details soon.</p>
+        </div>
+    </div>
+</div>
+
 <!-- WHAT THE AI LOOKS AT -->
 <div class="section">
     <div class="section-header">
@@ -326,76 +353,76 @@
 
     <div class="table-wrapper sport-panel active" id="panel-nba">
         <table class="stat-table">
-            <thead><tr><th>Stat</th><th>What It Measures</th><th>Weight</th></tr></thead>
+            <thead><tr><th>Stat</th></tr></thead>
             <tbody>
-                <tr><td><span class="stat-name">Injuries</span></td><td><span class="stat-desc">Key players out/questionable — Covers.com, refreshed 2× daily</span></td><td><span class="stat-weight high">0.20</span></td></tr>
-                <tr><td><span class="stat-name">Offensive Efficiency</span></td><td><span class="stat-desc">OffRtg differential — points per 100 possessions</span></td><td><span class="stat-weight med">0.11</span></td></tr>
-                <tr><td><span class="stat-name">Defensive Efficiency</span></td><td><span class="stat-desc">DefRtg differential — points allowed per 100 possessions</span></td><td><span class="stat-weight">0.10</span></td></tr>
-                <tr><td><span class="stat-name">Back-to-Back</span></td><td><span class="stat-desc">B2B schedule fatigue — win rate and scoring drop tracked</span></td><td><span class="stat-weight">0.09</span></td></tr>
-                <tr><td><span class="stat-name">Steals</span></td><td><span class="stat-desc">Steal rate differential — turnover creation edge</span></td><td><span class="stat-weight">0.09</span></td></tr>
-                <tr><td><span class="stat-name">Blocks</span></td><td><span class="stat-desc">Block rate differential — rim protection edge</span></td><td><span class="stat-weight">0.09</span></td></tr>
-                <tr><td><span class="stat-name">Pace</span></td><td><span class="stat-desc">Possessions per game — pace mismatch advantage</span></td><td><span class="stat-weight">0.09</span></td></tr>
-                <tr><td><span class="stat-name">Turnovers</span></td><td><span class="stat-desc">Turnover margin differential</span></td><td><span class="stat-weight">0.09</span></td></tr>
-                <tr><td><span class="stat-name">Recent Scoring Trends</span></td><td><span class="stat-desc">Last 5 game scoring momentum — hot vs cold teams</span></td><td><span class="stat-weight">0.09</span></td></tr>
-                <tr><td><span class="stat-name">Home/Road Splits</span></td><td><span class="stat-desc">Home vs away performance differential</span></td><td><span class="stat-weight">0.09</span></td></tr>
-                <tr><td><span class="stat-name">Common Opponents</span></td><td><span class="stat-desc">W/L vs shared opponents — last 20 games each team</span></td><td><span class="stat-weight">0.09</span></td></tr>
-                <tr><td><span class="stat-name">Rebounding</span></td><td><span class="stat-desc">Rebounding margin — second-chance possession edge</span></td><td><span class="stat-weight">0.09</span></td></tr>
-                <tr><td><span class="stat-name">Three-Point Shooting</span></td><td><span class="stat-desc">3PT% and volume differential</span></td><td><span class="stat-weight">0.09</span></td></tr>
-                <tr><td><span class="stat-name">Shooting %</span></td><td><span class="stat-desc">FG% differential</span></td><td><span class="stat-weight">0.07</span></td></tr>
-                <tr><td><span class="stat-name">Offensive Rebounding</span></td><td><span class="stat-desc">Second-chance points opportunity</span></td><td><span class="stat-weight">0.06</span></td></tr>
-                <tr><td><span class="stat-name">ATS Performance</span></td><td><span class="stat-desc">Cover rate last 10 games — market inefficiency signal</span></td><td><span class="stat-weight">0.08</span></td></tr>
+                <tr><td><span class="stat-name">Injuries</span></td></tr>
+                <tr><td><span class="stat-name">Offensive Efficiency</span></td></tr>
+                <tr><td><span class="stat-name">Defensive Efficiency</span></td></tr>
+                <tr><td><span class="stat-name">Back-to-Back</span></td></tr>
+                <tr><td><span class="stat-name">Steals</span></td></tr>
+                <tr><td><span class="stat-name">Blocks</span></td></tr>
+                <tr><td><span class="stat-name">Pace</span></td></tr>
+                <tr><td><span class="stat-name">Turnovers</span></td></tr>
+                <tr><td><span class="stat-name">Recent Scoring Trends</span></td></tr>
+                <tr><td><span class="stat-name">Home/Road Splits</span></td></tr>
+                <tr><td><span class="stat-name">Common Opponents</span></td></tr>
+                <tr><td><span class="stat-name">Rebounding</span></td></tr>
+                <tr><td><span class="stat-name">Three-Point Shooting</span></td></tr>
+                <tr><td><span class="stat-name">Shooting %</span></td></tr>
+                <tr><td><span class="stat-name">Offensive Rebounding</span></td></tr>
+                <tr><td><span class="stat-name">ATS Performance</span></td></tr>
             </tbody>
         </table>
     </div>
 
     <div class="table-wrapper sport-panel" id="panel-nhl">
         <table class="stat-table">
-            <thead><tr><th>Stat</th><th>What It Measures</th><th>Weight</th></tr></thead>
+            <thead><tr><th>Stat</th></tr></thead>
             <tbody>
-                <tr><td><span class="stat-name">Goalie</span></td><td><span class="stat-desc">Save %, GAA — starter confirmed before pick is generated</span></td><td><span class="stat-weight high">0.12</span></td></tr>
-                <tr><td><span class="stat-name">xG Matchup</span></td><td><span class="stat-desc">Expected goals differential — quality chances created vs allowed</span></td><td><span class="stat-weight med">0.10</span></td></tr>
-                <tr><td><span class="stat-name">Back-to-Back</span></td><td><span class="stat-desc">B2B performance drop — win rate and GPG decline on short rest</span></td><td><span class="stat-weight">0.07</span></td></tr>
-                <tr><td><span class="stat-name">GPG Matchup</span></td><td><span class="stat-desc">Goals per game vs opponent's goals allowed per game</span></td><td><span class="stat-weight">0.07</span></td></tr>
-                <tr><td><span class="stat-name">Power Play / PK</span></td><td><span class="stat-desc">PP% and PK% differential — special teams edge</span></td><td><span class="stat-weight">0.07</span></td></tr>
-                <tr><td><span class="stat-name">Recent Scoring Trends</span></td><td><span class="stat-desc">Last 5 game momentum indicator</span></td><td><span class="stat-weight">0.07</span></td></tr>
-                <tr><td><span class="stat-name">GSAA</span></td><td><span class="stat-desc">Goals Saved Above Average — true goalie quality beyond raw Sv%</span></td><td><span class="stat-weight">0.06</span></td></tr>
-                <tr><td><span class="stat-name">Shot Differential (CF%)</span></td><td><span class="stat-desc">Corsi proxy — possession and shot attempt edge</span></td><td><span class="stat-weight">0.06</span></td></tr>
-                <tr><td><span class="stat-name">Injuries</span></td><td><span class="stat-desc">Key players out/questionable — Covers.com, refreshed 2× daily</span></td><td><span class="stat-weight">0.06</span></td></tr>
-                <tr><td><span class="stat-name">Home/Road Splits</span></td><td><span class="stat-desc">Home vs away performance differential</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">Shots on Goal</span></td><td><span class="stat-desc">Shot volume differential — sustained pressure indicator</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">Goal Differential/Game</span></td><td><span class="stat-desc">Net goal margin per game — team quality composite</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">PP/PK Mismatch</span></td><td><span class="stat-desc">Cross-matchup: opponent PP% vs team PK%</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">Common Opponents</span></td><td><span class="stat-desc">W/L vs shared opponents</span></td><td><span class="stat-weight">0.04</span></td></tr>
-                <tr><td><span class="stat-name">Turnovers</span></td><td><span class="stat-desc">Takeaway/giveaway differential</span></td><td><span class="stat-weight">0.04</span></td></tr>
-                <tr><td><span class="stat-name">ATS Performance</span></td><td><span class="stat-desc">Cover rate last 10 games</span></td><td><span class="stat-weight">0.04</span></td></tr>
-                <tr><td><span class="stat-name">PDO (Luck Factor)</span></td><td><span class="stat-desc">Sh% + Sv% combined — regression-to-mean indicator</span></td><td><span class="stat-weight">0.04</span></td></tr>
-                <tr><td><span class="stat-name">Faceoff %</span></td><td><span class="stat-desc">Faceoff win rate — possession start advantage</span></td><td><span class="stat-weight">0.02</span></td></tr>
+                <tr><td><span class="stat-name">Goalie</span></td></tr>
+                <tr><td><span class="stat-name">xG Matchup</span></td></tr>
+                <tr><td><span class="stat-name">Back-to-Back</span></td></tr>
+                <tr><td><span class="stat-name">GPG Matchup</span></td></tr>
+                <tr><td><span class="stat-name">Power Play / PK</span></td></tr>
+                <tr><td><span class="stat-name">Recent Scoring Trends</span></td></tr>
+                <tr><td><span class="stat-name">GSAA</span></td></tr>
+                <tr><td><span class="stat-name">Shot Differential (CF%)</span></td></tr>
+                <tr><td><span class="stat-name">Injuries</span></td></tr>
+                <tr><td><span class="stat-name">Home/Road Splits</span></td></tr>
+                <tr><td><span class="stat-name">Shots on Goal</span></td></tr>
+                <tr><td><span class="stat-name">Goal Differential/Game</span></td></tr>
+                <tr><td><span class="stat-name">PP/PK Mismatch</span></td></tr>
+                <tr><td><span class="stat-name">Common Opponents</span></td></tr>
+                <tr><td><span class="stat-name">Turnovers</span></td></tr>
+                <tr><td><span class="stat-name">ATS Performance</span></td></tr>
+                <tr><td><span class="stat-name">PDO (Luck Factor)</span></td></tr>
+                <tr><td><span class="stat-name">Faceoff %</span></td></tr>
             </tbody>
         </table>
     </div>
 
     <div class="table-wrapper sport-panel" id="panel-ncaab">
         <table class="stat-table">
-            <thead><tr><th>Stat</th><th>What It Measures</th><th>Weight</th></tr></thead>
+            <thead><tr><th>Stat</th></tr></thead>
             <tbody>
-                <tr><td><span class="stat-name">Offensive Efficiency</span></td><td><span class="stat-desc">Adjusted offensive efficiency — KenPom AdjO differential</span></td><td><span class="stat-weight high">0.11</span></td></tr>
-                <tr><td><span class="stat-name">Injuries</span></td><td><span class="stat-desc">Key players out/questionable — Covers.com, refreshed 2× daily</span></td><td><span class="stat-weight high">0.11</span></td></tr>
-                <tr><td><span class="stat-name">Defensive Efficiency</span></td><td><span class="stat-desc">Adjusted defensive efficiency — AdjD differential</span></td><td><span class="stat-weight">0.06</span></td></tr>
-                <tr><td><span class="stat-name">Pace Matchup</span></td><td><span class="stat-desc">Tempo differential — slow-tempo teams compress games for upsets</span></td><td><span class="stat-weight">0.06</span></td></tr>
-                <tr><td><span class="stat-name">Recent Form</span></td><td><span class="stat-desc">Last 5 game performance trend</span></td><td><span class="stat-weight">0.06</span></td></tr>
-                <tr><td><span class="stat-name">Shooting %</span></td><td><span class="stat-desc">Field goal % differential</span></td><td><span class="stat-weight">0.06</span></td></tr>
-                <tr><td><span class="stat-name">Rebounding Margin</span></td><td><span class="stat-desc">Total rebound differential</span></td><td><span class="stat-weight">0.06</span></td></tr>
-                <tr><td><span class="stat-name">Three-Point Shooting</span></td><td><span class="stat-desc">3PT% and volume differential</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">Win %</span></td><td><span class="stat-desc">Overall and conference record</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">Turnover Differential</span></td><td><span class="stat-desc">Turnovers forced vs committed</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">Steal Rate</span></td><td><span class="stat-desc">Steals per game — pressure defense indicator</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">Offensive Rebounding</span></td><td><span class="stat-desc">Second-chance points opportunities</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">ATS Performance</span></td><td><span class="stat-desc">Cover rate last 10 games</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">Block Rate</span></td><td><span class="stat-desc">Blocks per game — rim protection differential</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">Conference Strength</span></td><td><span class="stat-desc">Strength of schedule — how battle-tested is the roster</span></td><td><span class="stat-weight">0.05</span></td></tr>
-                <tr><td><span class="stat-name">Home Court Advantage</span></td><td><span class="stat-desc">Home win rate boost</span></td><td><span class="stat-weight">0.03</span></td></tr>
-                <tr><td><span class="stat-name">Experience</span></td><td><span class="stat-desc">Veteran vs young roster — upperclassmen handle pressure better</span></td><td><span class="stat-weight">0.02</span></td></tr>
-                <tr><td><span class="stat-name">Turnover Margin</span></td><td><span class="stat-desc">Net turnover differential</span></td><td><span class="stat-weight">0.02</span></td></tr>
+                <tr><td><span class="stat-name">Offensive Efficiency</span></td></tr>
+                <tr><td><span class="stat-name">Injuries</span></td></tr>
+                <tr><td><span class="stat-name">Defensive Efficiency</span></td></tr>
+                <tr><td><span class="stat-name">Pace Matchup</span></td></tr>
+                <tr><td><span class="stat-name">Recent Form</span></td></tr>
+                <tr><td><span class="stat-name">Shooting %</span></td></tr>
+                <tr><td><span class="stat-name">Rebounding Margin</span></td></tr>
+                <tr><td><span class="stat-name">Three-Point Shooting</span></td></tr>
+                <tr><td><span class="stat-name">Win %</span></td></tr>
+                <tr><td><span class="stat-name">Turnover Differential</span></td></tr>
+                <tr><td><span class="stat-name">Steal Rate</span></td></tr>
+                <tr><td><span class="stat-name">Offensive Rebounding</span></td></tr>
+                <tr><td><span class="stat-name">ATS Performance</span></td></tr>
+                <tr><td><span class="stat-name">Block Rate</span></td></tr>
+                <tr><td><span class="stat-name">Conference Strength</span></td></tr>
+                <tr><td><span class="stat-name">Home Court Advantage</span></td></tr>
+                <tr><td><span class="stat-name">Experience</span></td></tr>
+                <tr><td><span class="stat-name">Turnover Margin</span></td></tr>
             </tbody>
         </table>
     </div>
@@ -425,7 +452,7 @@
         <div class="feature-card">
             <div class="feature-icon amber"><i class="fas fa-user-injured"></i></div>
             <h3>Real-Time Injury Data</h3>
-            <p>Covers.com integration for all three sports. Refreshed at 5am and 5pm EST daily so you never bet blind on a player who didn't suit up.</p>
+            <p>Live injury data for all three sports. Refreshed at 5am and 5pm EST daily so you never bet blind on a player who didn't suit up.</p>
             <span class="feature-tag">Refreshed 2× Daily</span>
         </div>
         <div class="feature-card">
@@ -476,11 +503,11 @@
         </div>
         <ul class="share-bullets">
             <li><strong>NBA · NHL · NCAAB</strong> — sport-specific weighted models, independent learning per sport</li>
-            <li><strong>Real injury data</strong> from Covers.com, refreshed twice daily — no blind bets on missing players</li>
+            <li><strong>Real injury data</strong> refreshed twice daily — no blind bets on missing players</li>
             <li><strong>Auto-resolving picks</strong> + leaderboard to track everyone's performance honestly</li>
             <li><strong>MLB pitcher model</strong> (28 stats) dropping Opening Day 2026 — SIERA, xFIP, Stuff+, CSW%, wOBA</li>
         </ul>
-        <div class="share-url"><i class="fas fa-link"></i> sportsbettingaianalyzer.com &nbsp;·&nbsp; github.com/seang1121/Betting-AI-Analyzer</div>
+        <div class="share-url"><i class="fas fa-link"></i> sportsbettingaianalyzer.com</div>
     </div>
 
     <div class="share-actions">
@@ -496,7 +523,7 @@
         <div class="mlb-icon">⚾</div>
         <div class="mlb-text">
             <h3>MLB Pitcher-First Model — Opening Day 2026</h3>
-            <p>28 advanced stats. All picks gated on starting pitcher confirmation. FanGraphs + Statcast — SIERA, xFIP, Stuff+, CSW%, wOBA, Barrel%, catcher framing, park factors, weather for totals.</p>
+            <p>28 advanced stats. All picks gated on starting pitcher confirmation. SIERA, xFIP, Stuff+, CSW%, wOBA, Barrel%, catcher framing, park factors, weather for totals.</p>
             <div class="mlb-stats">
                 <span class="mlb-stat"><i class="fas fa-circle"></i> 28 weighted stats</span>
                 <span class="mlb-stat"><i class="fas fa-circle"></i> Pitcher confirmation gate</span>
@@ -520,7 +547,7 @@
         <div class="step">
             <div class="step-num">1</div>
             <h3>Request Access</h3>
-            <p>Fill out the form below — takes 30 seconds. Tell us your name, email, and what you bet on.</p>
+            <p>Fill out the form above — takes 30 seconds. Tell us your name, email, and what you bet on.</p>
         </div>
         <div class="step">
             <div class="step-num">2</div>
@@ -536,42 +563,10 @@
 </div>
 </div>
 
-<!-- REQUEST FORM -->
-<div class="form-section" id="request">
-    <div class="form-card">
-        <h2>Request Access</h2>
-        <p class="subtitle">Private group — tell us a bit about yourself and we'll get you set up.</p>
-        <div id="formError" class="form-error"></div>
-        <form id="requestForm">
-            <div class="form-group">
-                <label for="reqName">Full Name</label>
-                <input type="text" id="reqName" placeholder="John Smith" maxlength="100" required>
-            </div>
-            <div class="form-group">
-                <label for="reqEmail">Email Address</label>
-                <input type="email" id="reqEmail" placeholder="john@example.com" maxlength="200" required>
-            </div>
-            <div class="form-group">
-                <label for="reqReason">What do you bet on? <span style="color:var(--muted);font-weight:400;">(optional)</span></label>
-                <textarea id="reqReason" placeholder="NBA spreads, NHL puck line, NCAAB totals..." maxlength="2000"></textarea>
-            </div>
-            <button type="submit" class="form-submit" id="submitBtn">
-                <i class="fas fa-paper-plane"></i> Submit Request
-            </button>
-        </form>
-        <div class="form-success" id="formSuccess">
-            <div class="check-icon"><i class="fas fa-check"></i></div>
-            <h3>Request Submitted!</h3>
-            <p>We'll review your request and reach out with your login details soon.</p>
-        </div>
-    </div>
-</div>
-
 <!-- FOOTER -->
 <footer class="footer">
     <div class="footer-links">
         <a href="/login">Sign In</a>
-        <a href="https://github.com/seang1121/Betting-AI-Analyzer" target="_blank">GitHub</a>
         <a href="/privacy">Privacy</a>
         <a href="/terms">Terms</a>
     </div>
@@ -597,10 +592,9 @@ NBA · NHL · NCAAB
 
 MLB pitcher model (28 stats) drops Opening Day 2026.
 
-sportsbettingaianalyzer.com
-github.com/seang1121/Betting-AI-Analyzer`;
+sportsbettingaianalyzer.com`;
 
-const redditPost = `Title: Built an open-source AI betting analyzer — NBA/NHL/NCAAB, 20+ stats per sport, auto-learning, live at sportsbettingaianalyzer.com
+const redditPost = `Title: Built an AI betting analyzer — NBA/NHL/NCAAB, 20+ stats per sport, auto-learning, live at sportsbettingaianalyzer.com
 
 Been building this for a few months. Here's what it does:
 
@@ -613,7 +607,6 @@ Been building this for a few months. Here's what it does:
 - Every win/loss attributed to the stats that drove the pick
 - Each sport learns separately — NBA injuries and NHL goalie injuries are completely independent
 - Weights auto-adjust. High-performing stats get more weight over time.
-- Admin picks weighted 65%, user picks 35%
 
 **Fully automated:**
 - Scans all games 4x daily (10am / 2pm / 6pm / 10pm EST)
@@ -624,7 +617,6 @@ Been building this for a few months. Here's what it does:
 28 stats — SIERA, xFIP, Stuff+, CSW%, wOBA, Barrel%, catcher framing, park factors, weather.
 All picks locked until both starters confirmed.
 
-GitHub: github.com/seang1121/Betting-AI-Analyzer
 Live site: sportsbettingaianalyzer.com`;
 
 function copyText(type) {
